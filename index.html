@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oddiy Ro'yxatdan o'tish va Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="registerForm" class="form-box">
+    <h2>Sign Up</h2>
+    <label for="FirstName">First Name</label>
+    <input type="text" id="FirstName" name="FirstName">
+
+    <label for="LastName">Last Name</label>
+    <input type="text" id="LastName" name="LastName">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+
+    <label for="Password">Password</label>
+    <input type="password" id="Password" name="Password">
+
+    <label for="ConfirmPassword">Confirm Password</label>
+    <input type="password" id="ConfirmPassword" name="ConfirmPassword">
+
+    <button type="submit">Register</button>
+    <p id="registerMsg"></p>
+  </form>
+
+  <form id="loginForm" class="form-box">
+    <h2>Login</h2>
+    <label for="loginEmail">Email</label>
+    <input type="email" id="loginEmail" name="email">
+
+    <label for="loginPassword">Password</label>
+    <input type="password" id="loginPassword" name="Password">
+
+    <button type="submit">Login</button>
+    <p id="loginMsg"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
